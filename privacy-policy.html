@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — ConferenceAlert</title>
+    <meta name="description" content="ConferenceAlert Privacy Policy — how we collect, use, and protect your personal data. Covering email communication, bounce handling, and GDPR compliance.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://conferencealert.online/privacy-policy">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Privacy Policy — ConferenceAlert">
+    <meta property="og:description" content="Read our full privacy policy covering data collection, email communication practices, and your rights.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://conferencealert.online/privacy-policy">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .legal-page-wrapper {
+            min-height: calc(100vh - var(--header-height));
+            background-color: var(--bg-secondary);
+            padding: var(--space-6) 0 var(--space-8);
+        }
+        .legal-container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 var(--space-3);
+        }
+        .legal-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: var(--space-4);
+        }
+        .legal-breadcrumb a { color: var(--primary-color); font-weight: 500; }
+        .legal-breadcrumb svg { width: 14px; height: 14px; }
+        .legal-header {
+            background-color: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: var(--space-4);
+            margin-bottom: var(--space-3);
+            box-shadow: var(--shadow-sm);
+        }
+        .legal-header-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 12px;
+            background-color: var(--primary-color-light);
+            color: var(--primary-color);
+            font-size: 12px;
+            font-weight: 600;
+            border-radius: 100px;
+            margin-bottom: var(--space-2);
+            letter-spacing: 0.02em;
+        }
+        .legal-header-badge svg { width: 13px; height: 13px; }
+        .legal-title {
+            font-size: 36px;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: var(--text-primary);
+            line-height: 1.15;
+            margin-bottom: 8px;
+        }
+        .legal-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-3);
+            font-size: 13px;
+            color: var(--text-muted);
+            padding-top: var(--space-2);
+            border-top: 1px solid var(--border-color);
+            margin-top: var(--space-2);
+        }
+        .legal-meta-item { display: flex; align-items: center; gap: 6px; }
+        .legal-meta-item svg { width: 14px; height: 14px; }
+        .toc-card {
+            background-color: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-default);
+            padding: var(--space-3);
+            margin-bottom: var(--space-3);
+            box-shadow: var(--shadow-sm);
+        }
+        .toc-title {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-muted);
+            margin-bottom: var(--space-2);
+        }
+        .toc-list { display: flex; flex-direction: column; gap: 6px; }
+        .toc-list li { list-style: none; }
+        .toc-list a {
+            font-size: 14px;
+            color: var(--primary-color);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 0;
+        }
+        .toc-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            background-color: var(--primary-color-light);
+            color: var(--primary-color);
+            font-size: 11px;
+            font-weight: 700;
+            border-radius: 100px;
+            flex-shrink: 0;
+        }
+        .legal-body {
+            background-color: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: var(--space-4);
+            box-shadow: var(--shadow-sm);
+        }
+        .legal-section {
+            padding: var(--space-3) 0;
+            border-bottom: 1px solid var(--border-color);
+            scroll-margin-top: calc(var(--header-height) + 24px);
+        }
+        .legal-section:last-child { border-bottom: none; padding-bottom: 0; }
+        .legal-section:first-child { padding-top: 0; }
+        .section-number {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--primary-color);
+            margin-bottom: 6px;
+        }
+        .legal-section h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.02em;
+            margin-bottom: var(--space-2);
+            line-height: 1.3;
+        }
+        .legal-section p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: var(--space-2);
+        }
+        .legal-section p:last-child { margin-bottom: 0; }
+        .legal-section ul, .legal-section ol {
+            padding-left: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: var(--space-2);
+        }
+        .legal-section ul li, .legal-section ol li {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .legal-section ul li::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background-color: var(--primary-color);
+            border-radius: 50%;
+            margin-top: 8px;
+            flex-shrink: 0;
+        }
+        .highlight-box {
+            background-color: var(--primary-color-light);
+            border: 1px solid rgba(37, 99, 235, 0.2);
+            border-radius: var(--radius-default);
+            padding: var(--space-2) var(--space-3);
+            margin: var(--space-2) 0;
+        }
+        .highlight-box p {
+            color: #1e40af !important;
+            font-size: 14px !important;
+            font-weight: 500;
+            margin-bottom: 0 !important;
+        }
+        .success-box {
+            background-color: var(--success-color-light);
+            border: 1px solid rgba(22, 163, 74, 0.2);
+            border-radius: var(--radius-default);
+            padding: var(--space-2) var(--space-3);
+            margin: var(--space-2) 0;
+        }
+        .success-box p {
+            color: #166534 !important;
+            font-size: 14px !important;
+            font-weight: 500;
+            margin-bottom: 0 !important;
+        }
+        .legal-contact-box {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-default);
+            padding: var(--space-3);
+            margin-top: var(--space-2);
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-2);
+        }
+        .legal-contact-icon {
+            width: 40px; height: 40px;
+            background-color: var(--primary-color-light);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .legal-contact-icon svg { width: 18px; height: 18px; color: var(--primary-color); }
+        .legal-contact-box h4 { font-size: 15px; font-weight: 600; color: var(--text-primary); margin-bottom: 4px; }
+        .legal-contact-box p { font-size: 14px; color: var(--text-secondary); margin: 0; }
+        .legal-contact-box a { color: var(--primary-color); font-weight: 500; }
+        .legal-footer-nav {
+            margin-top: var(--space-4);
+            padding-top: var(--space-3);
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: var(--space-2);
+        }
+        .legal-footer-nav p { font-size: 13px; color: var(--text-muted); }
+        .legal-footer-links { display: flex; gap: var(--space-3); }
+        .legal-footer-links a { font-size: 13px; color: var(--primary-color); font-weight: 500; }
+        @media (max-width: 640px) {
+            .legal-title { font-size: 26px; }
+            .legal-body { padding: var(--space-3); }
+            .legal-header { padding: var(--space-3); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="/" class="logo" id="nav-logo-privacy">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg>
+                <span class="logo-text">ConferenceAlert</span>
+            </a>
+            <nav>
+                <ul class="nav-list" style="gap: 24px;">
+                    <li><a href="/" class="nav-link" id="nav-home-pp">Home</a></li>
+                    <li><a href="/#about-section" class="nav-link" id="nav-about-pp">About</a></li>
+                    <li><a href="/#contact-section" class="nav-link" id="nav-contact-pp">Contact</a></li>
+                    <li><a href="/support" class="nav-link" id="nav-support-pp">Support</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="legal-page-wrapper">
+        <div class="legal-container">
+
+            <!-- Breadcrumb -->
+            <div class="legal-breadcrumb">
+                <a href="/" id="breadcrumb-home-pp">Home</a>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                <span>Privacy Policy</span>
+            </div>
+
+            <!-- Page Header -->
+            <div class="legal-header">
+                <div class="legal-header-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    Legal Document
+                </div>
+                <h1 class="legal-title">Privacy Policy</h1>
+                <p style="font-size:15px; color: var(--text-secondary); margin-top: 8px;">
+                    This policy describes how <strong>ConferenceAlert Academic Association</strong> collects, uses, and protects your personal data when you use our virtual scientific conference directory.
+                </p>
+                <div class="legal-meta">
+                    <div class="legal-meta-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        <span>Last Updated: July 7, 2026</span>
+                    </div>
+                    <div class="legal-meta-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span>Contact: <a href="mailto:support@conferencealert.online" style="color:var(--primary-color);">support@conferencealert.online</a></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table of Contents -->
+            <div class="toc-card">
+                <p class="toc-title">Table of Contents</p>
+                <ul class="toc-list">
+                    <li><a href="#section-1"><span class="toc-num">1</span> Introduction &amp; Data Controller</a></li>
+                    <li><a href="#section-2"><span class="toc-num">2</span> Data We Collect</a></li>
+                    <li><a href="#section-3"><span class="toc-num">3</span> How We Use Your Data</a></li>
+                    <li><a href="#section-4"><span class="toc-num">4</span> Email Communication &amp; Anti-Spam Policy</a></li>
+                    <li><a href="#section-5"><span class="toc-num">5</span> Email Deliverability &amp; Bounce Handling (Amazon SES)</a></li>
+                    <li><a href="#section-6"><span class="toc-num">6</span> Legal Basis for Processing (GDPR)</a></li>
+                    <li><a href="#section-7"><span class="toc-num">7</span> Third-Party Disclosures</a></li>
+                    <li><a href="#section-8"><span class="toc-num">8</span> Data Retention</a></li>
+                    <li><a href="#section-9"><span class="toc-num">9</span> Cookie Policy</a></li>
+                    <li><a href="#section-10"><span class="toc-num">10</span> Your Rights</a></li>
+                    <li><a href="#section-11"><span class="toc-num">11</span> Security</a></li>
+                    <li><a href="#section-12"><span class="toc-num">12</span> Changes to This Policy</a></li>
+                    <li><a href="#section-13"><span class="toc-num">13</span> Contact &amp; Data Protection</a></li>
+                </ul>
+            </div>
+
+            <!-- Main Body -->
+            <div class="legal-body">
+
+                <div class="legal-section" id="section-1">
+                    <p class="section-number">Section 01</p>
+                    <h2>Introduction &amp; Data Controller</h2>
+                    <p>ConferenceAlert Academic Association ("ConferenceAlert," "we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and share information when you visit <strong>conferencealert.online</strong> or use our virtual scientific conference directory services.</p>
+                    <p><strong>Data Controller:</strong><br>
+                    ConferenceAlert Academic Association<br>
+                    Level 4, Academic Plaza, HITEC City, Hyderabad — 500081, India<br>
+                    Email: <a href="mailto:support@conferencealert.online" style="color:var(--primary-color);">support@conferencealert.online</a> &nbsp;|&nbsp; Phone: +91 94408 26021</p>
+                </div>
+
+                <div class="legal-section" id="section-2">
+                    <p class="section-number">Section 02</p>
+                    <h2>Data We Collect</h2>
+                    <p>We collect only the minimum data necessary to provide our services:</p>
+                    <ul>
+                        <li><strong>Identity Data:</strong> Full name, academic title, institutional affiliation — collected when you submit an enquiry, abstract, or registration.</li>
+                        <li><strong>Contact Data:</strong> Email address and telephone number — collected only through direct voluntary opt-in actions by you.</li>
+                        <li><strong>Usage Data:</strong> IP address, browser type, and page interaction logs — collected automatically via server logs to improve security and performance.</li>
+                        <li><strong>Correspondence Data:</strong> Messages submitted via our contact or enquiry forms.</li>
+                        <li><strong>Technical Data:</strong> Session cookies used to maintain your state during virtual conference room access.</li>
+                    </ul>
+                    <p>We do <strong>not</strong> collect sensitive personal data such as financial details, national ID numbers, or health records.</p>
+                </div>
+
+                <div class="legal-section" id="section-3">
+                    <p class="section-number">Section 03</p>
+                    <h2>How We Use Your Data</h2>
+                    <ul>
+                        <li>To respond to academic enquiries submitted via our contact forms.</li>
+                        <li>To process conference registrations and abstract submissions.</li>
+                        <li>To send <strong>transactional email notifications</strong> triggered by your specific actions — registration confirmation, abstract acknowledgement, peer-review outcomes, and event schedules.</li>
+                        <li>To publish accepted peer-reviewed abstracts and conference proceedings.</li>
+                        <li>To improve and secure our website infrastructure.</li>
+                        <li>To comply with applicable legal obligations.</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>We do not use your data for profiling, behavioral advertising, or any automated decision-making that produces legal effects.</strong></p>
+                    </div>
+                </div>
+
+                <div class="legal-section" id="section-4">
+                    <p class="section-number">Section 04</p>
+                    <h2>Email Communication &amp; Anti-Spam Policy</h2>
+                    <p>ConferenceAlert operates a strict <strong>permission-based, transactional-only email model</strong>. All emails are triggered exclusively by specific user actions such as:</p>
+                    <ul>
+                        <li>Submitting an enquiry or contact form (a confirmation email is sent to the submitted address)</li>
+                        <li>Registering for a virtual conference (confirmation and event access details)</li>
+                        <li>Submitting a research abstract (submission acknowledgement and peer-review updates)</li>
+                    </ul>
+                    <div class="success-box">
+                        <p>&#10003; <strong>We strictly prohibit:</strong> bulk marketing campaigns, unsolicited cold emails, purchased email lists, scraped or harvested email addresses, or any form of spam. All email addresses are collected only through explicit voluntary user actions on our platform.</p>
+                    </div>
+                    <p>Where we send non-critical academic update notifications, every such email includes a clear, one-click <strong>unsubscribe link</strong> processed immediately and permanently. Our practices comply with <strong>CAN-SPAM (USA)</strong>, <strong>CASL (Canada)</strong>, and <strong>EU ePrivacy Directive</strong> requirements.</p>
+                </div>
+
+                <div class="legal-section" id="section-5">
+                    <p class="section-number">Section 05</p>
+                    <h2>Email Deliverability &amp; Bounce Handling (Amazon SES)</h2>
+                    <p>All transactional emails from ConferenceAlert are delivered via <strong>Amazon Simple Email Service (Amazon SES)</strong>, using our fully verified domain (<strong>conferencealert.online</strong>) with proper <strong>SPF</strong>, <strong>DKIM</strong>, and <strong>DMARC</strong> authentication configured.</p>
+                    <p>We operate an automated email compliance and suppression management system:</p>
+                    <ul>
+                        <li><strong>Hard Bounces:</strong> Email addresses generating a hard bounce (invalid mailbox) are automatically and permanently added to our suppression list via Amazon SES SNS notification hooks. No further emails are ever sent to that address.</li>
+                        <li><strong>Soft Bounces:</strong> Temporary delivery failures are tracked. Persistent soft bounces are escalated to suppression after a defined threshold.</li>
+                        <li><strong>Spam Complaints:</strong> Any address that marks our email as spam is immediately and permanently suppressed. Complaint rates are monitored in real-time.</li>
+                        <li><strong>Unsubscribes:</strong> One-click List-Unsubscribe headers are included in all applicable emails and processed instantly.</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>Target Metrics:</strong> Complaint rate &lt; 0.08% &nbsp;|&nbsp; Hard bounce rate &lt; 1.5% — fully aligned with AWS Trust &amp; Safety policies.</p>
+                    </div>
+                </div>
+
+                <div class="legal-section" id="section-6">
+                    <p class="section-number">Section 06</p>
+                    <h2>Legal Basis for Processing (GDPR)</h2>
+                    <p>For users in the European Economic Area, we process your personal data under the following lawful bases:</p>
+                    <ul>
+                        <li><strong>Contractual Necessity:</strong> Processing required to fulfil a conference registration or abstract submission.</li>
+                        <li><strong>Legitimate Interests:</strong> Sending transactional notifications, improving website security, preventing fraud.</li>
+                        <li><strong>Consent:</strong> Where you have explicitly opted in to receive optional academic updates — withdrawable at any time.</li>
+                        <li><strong>Legal Obligation:</strong> Where processing is required to comply with applicable laws.</li>
+                    </ul>
+                </div>
+
+                <div class="legal-section" id="section-7">
+                    <p class="section-number">Section 07</p>
+                    <h2>Third-Party Disclosures</h2>
+                    <p>ConferenceAlert does <strong>not</strong> sell, trade, rent, or lease your personal information to any third parties. We share information only with trusted service providers delivering our platform:</p>
+                    <ul>
+                        <li><strong>Amazon Web Services (AWS):</strong> Cloud infrastructure and Amazon SES for transactional email — subject to AWS's Data Processing Agreement.</li>
+                        <li><strong>Video Conferencing Providers:</strong> Virtual room platforms for hosting live sessions — only event-relevant access credentials are shared.</li>
+                        <li><strong>Proceedings Publishers:</strong> For publishing accepted abstracts — only author name, affiliation, and abstract content are shared with explicit author consent.</li>
+                    </ul>
+                </div>
+
+                <div class="legal-section" id="section-8">
+                    <p class="section-number">Section 08</p>
+                    <h2>Data Retention</h2>
+                    <ul>
+                        <li><strong>Enquiry / Contact Data:</strong> Retained for 24 months from submission date, then securely deleted.</li>
+                        <li><strong>Conference Registration Data:</strong> Retained for 36 months after the conference date, then deleted.</li>
+                        <li><strong>Email Suppression Lists:</strong> Permanently maintained to ensure suppressed addresses are never re-contacted.</li>
+                        <li><strong>Usage / Server Log Data:</strong> Automatically purged after 90 days.</li>
+                        <li><strong>Published Abstracts:</strong> Retained indefinitely as part of the public scholarly record, consistent with open-access academic publishing standards.</li>
+                    </ul>
+                </div>
+
+                <div class="legal-section" id="section-9">
+                    <p class="section-number">Section 09</p>
+                    <h2>Cookie Policy</h2>
+                    <p>We use a minimal set of cookies necessary to operate the website:</p>
+                    <ul>
+                        <li><strong>Session Cookies (Essential):</strong> Maintain your login state during virtual conference room sessions. Expire when you close your browser.</li>
+                        <li><strong>Preference Cookies (Functional):</strong> Store your search and filter preferences during a single visit. No personal data transmitted externally.</li>
+                    </ul>
+                    <p>We do <strong>not</strong> use advertising cookies, tracking pixels, or third-party analytics that monitor behavior across external websites. You may disable cookies in your browser settings.</p>
+                </div>
+
+                <div class="legal-section" id="section-10">
+                    <p class="section-number">Section 10</p>
+                    <h2>Your Rights</h2>
+                    <p>Depending on your jurisdiction, you have the following rights regarding your personal data:</p>
+                    <ul>
+                        <li><strong>Right of Access:</strong> Request a copy of data we hold about you.</li>
+                        <li><strong>Right of Rectification:</strong> Request correction of inaccurate data.</li>
+                        <li><strong>Right to Erasure:</strong> Request deletion of your personal data (subject to legal retention obligations).</li>
+                        <li><strong>Right to Restrict Processing:</strong> Request limited use of your data in certain circumstances.</li>
+                        <li><strong>Right to Data Portability:</strong> Request your data in a structured, machine-readable format.</li>
+                        <li><strong>Right to Object:</strong> Object to processing based on legitimate interests, including unsubscribing from communications.</li>
+                        <li><strong>Right to Withdraw Consent:</strong> Where processing is based on consent, withdraw at any time without affecting prior processing.</li>
+                    </ul>
+                    <p>To exercise these rights, email <a href="mailto:support@conferencealert.online" style="color:var(--primary-color);">support@conferencealert.online</a>. We respond within <strong>30 days</strong>.</p>
+                </div>
+
+                <div class="legal-section" id="section-11">
+                    <p class="section-number">Section 11</p>
+                    <h2>Security</h2>
+                    <ul>
+                        <li><strong>HTTPS / TLS Encryption:</strong> All data between your browser and our servers is encrypted using TLS 1.2 or higher.</li>
+                        <li><strong>Email Authentication:</strong> All emails sent using SPF, DKIM, and DMARC-authenticated domain credentials.</li>
+                        <li><strong>Access Controls:</strong> Personal data accessible only to authorised staff on a strict need-to-know basis.</li>
+                        <li><strong>Regular Security Reviews:</strong> Periodic security audits and vulnerability assessments.</li>
+                    </ul>
+                </div>
+
+                <div class="legal-section" id="section-12">
+                    <p class="section-number">Section 12</p>
+                    <h2>Changes to This Policy</h2>
+                    <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last Updated" date above. For material changes, registered users will be notified via a transactional email. Continued use of our platform after changes take effect constitutes acceptance of the updated policy.</p>
+                </div>
+
+                <div class="legal-section" id="section-13">
+                    <p class="section-number">Section 13</p>
+                    <h2>Contact &amp; Data Protection</h2>
+                    <p>For privacy-related questions, data requests, or to exercise your rights, contact us:</p>
+                    <div class="legal-contact-box">
+                        <div class="legal-contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </div>
+                        <div>
+                            <h4>Privacy &amp; Data Protection</h4>
+                            <p>
+                                Email: <a href="mailto:support@conferencealert.online">support@conferencealert.online</a><br>
+                                Phone: <a href="tel:+919440826021">+91 94408 26021</a><br>
+                                Address: Level 4, Academic Plaza, HITEC City, Hyderabad — 500081, India<br>
+                                Response time: Within 30 business days for data requests.
+                            </p>
+                        </div>
+                    </div>
+                    <p style="margin-top: var(--space-2);">If you are located in the EU/EEA and believe your data protection rights have been violated, you have the right to lodge a complaint with your local <strong>Data Protection Authority (DPA)</strong>.</p>
+                </div>
+
+            </div><!-- /.legal-body -->
+
+            <!-- Footer Nav -->
+            <div class="legal-footer-nav">
+                <p>© 2026 ConferenceAlert Academic Association. All rights reserved.</p>
+                <div class="legal-footer-links">
+                    <a href="/terms" id="footer-terms-pp">Terms &amp; Conditions</a>
+                    <a href="/support" id="footer-support-pp">Support</a>
+                    <a href="/#contact-section" id="footer-contact-pp">Contact Us</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

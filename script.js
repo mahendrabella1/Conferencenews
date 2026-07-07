@@ -683,6 +683,12 @@ const legalDocuments = {
             
             <h4>5. Security and Cookies</h4>
             <p>We use industry-standard HTTPS encryption. Cookies are utilized solely to keep track of virtual room sessions and maintain authentication states during live presentations.</p>
+
+            <h4>6. Email Communication & Anti-Spam Policy</h4>
+            <p>ConferenceAlert strictly enforces a permission-based communication model. We only send transactional emails triggered by user interactions inside our platform (e.g., registration verification, peer-review outcomes, conference schedules, and enquiry responses). We strictly prohibit, and do not participate in, bulk marketing campaigns, unsolicited cold outreach, or the use of scraped/purchased email databases.</p>
+
+            <h4>7. Email Compliance & Reputation Management</h4>
+            <p>We send all notification emails via Amazon SES utilizing validated domain credentials (SPF, DKIM, and DMARC alignment). In compliance with international anti-spam standards and AWS Trust & Safety policies, we run automated suppression list synchronization. If an email address registers a hard bounce (e.g., invalid mailbox) or triggers a complaint, our backend suppression hook immediately ceases all further communication attempts to that address. This maintains our complaint rate below 0.1% and bounce rate below 2.0%.</p>
         `
     },
     terms: {
@@ -702,6 +708,9 @@ const legalDocuments = {
 
             <h4>5. System Security</h4>
             <p>You must not attempt to hack, disrupt, upload malicious code, or gain unauthorized access to the attendee registry database or video stream coordinates.</p>
+
+            <h4>6. User Identity and Email Accuracy</h4>
+            <p>You must provide a valid, active academic or institutional email address when submitting abstracts or registrations. Providing invalid, fake, or inactive email mailboxes is a violation of these terms. Because our platform coordinates virtual credentials dynamically, any account associated with multiple failed email delivery reports (hard bounces) or spam complaints will be suspended immediately to protect system integrity.</p>
         `
     },
     refund: {
@@ -1435,6 +1444,7 @@ function setupEventHandlers() {
             { id: 'about-section', linkId: 'nav-about' },
             { id: 'conferences-section', linkId: 'nav-conferences' },
             { id: 'disciplines-section', linkId: 'nav-disciplines' },
+            { id: 'faq-section', linkId: 'nav-faq' },
             { id: 'contact-section', linkId: 'nav-contact' }
         ];
 
@@ -1554,6 +1564,35 @@ function setupEventHandlers() {
         if (e.target === modal) {
             closeLegalDoc();
         }
+    });
+
+    // Help & FAQs Accordion toggles
+    document.querySelectorAll('.faq-question').forEach(questionBtn => {
+        questionBtn.addEventListener('click', () => {
+            const faqItem = questionBtn.parentElement;
+            const answer = faqItem.querySelector('.faq-answer');
+            const isActive = faqItem.classList.contains('active');
+
+            // Close other open FAQ items for a clean accordion experience
+            document.querySelectorAll('.faq-item').forEach(item => {
+                if (item !== faqItem) {
+                    item.classList.remove('active');
+                    const otherAnswer = item.querySelector('.faq-answer');
+                    if (otherAnswer) otherAnswer.style.maxHeight = null;
+                    item.querySelector('.faq-question')?.setAttribute('aria-expanded', 'false');
+                }
+            });
+
+            if (isActive) {
+                faqItem.classList.remove('active');
+                answer.style.maxHeight = null;
+                questionBtn.setAttribute('aria-expanded', 'false');
+            } else {
+                faqItem.classList.add('active');
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                questionBtn.setAttribute('aria-expanded', 'true');
+            }
+        });
     });
 }
 

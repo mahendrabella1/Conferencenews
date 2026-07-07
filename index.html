@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ConferenceAlert - International Scientific Conferences Directory</title>
     <meta name="description" content="Browse global peer-reviewed scientific conferences organized across 11 key disciplines. 100% virtual, enabling worldwide participation without travel or visa barriers.">
+    <link rel="canonical" href="https://conferencealert.online/">
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:title" content="ConferenceAlert — International Scientific Conferences Directory">
+    <meta property="og:description" content="Browse 600+ global peer-reviewed virtual scientific conferences across 11 disciplines. Zero travel, zero visa — present your research from anywhere.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://conferencealert.online/">
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,7 +46,9 @@
                     <li><a href="#about-section" class="nav-link" id="nav-about">About</a></li>
                     <li><a href="#disciplines-section" class="nav-link" id="nav-disciplines">Disciplines</a></li>
                     <li><a href="#conferences-section" class="nav-link" id="nav-conferences">Conferences</a></li>
+                    <li><a href="#faq-section" class="nav-link" id="nav-faq">FAQs</a></li>
                     <li><a href="#contact-section" class="nav-link" id="nav-contact">Contact</a></li>
+                    <li><a href="/support" class="nav-link" id="nav-support">Support</a></li>
                 </ul>
             </nav>
         </div>
@@ -427,6 +435,77 @@
         </div>
     </section>
 
+    <!-- Help & FAQs Section -->
+    <section class="faq-section" id="faq-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Help & Frequently Asked Questions</h2>
+                <p>Learn more about how ConferenceAlert operates virtual-first events, manages scientific inquiries, and handles email communications.</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" id="faq-q1">
+                        <span>How do I receive conference schedules and event updates?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All schedules, abstract submission acknowledgements, peer review reports, and attendee coordinates are sent via email as transaction-based notifications. When you register or submit an enquiry, an automatic verification email is sent. You must confirm your email to activate notifications.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" id="faq-q2">
+                        <span>Are these conferences virtual or in-person?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All conferences hosted on the ConferenceAlert directory are 100% virtual and conducted entirely online. This removes physical boundaries, travel costs, visa paperwork, and geographical limits, allowing global research teams to present work from their home institutions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" id="faq-q3">
+                        <span>What is your policy on email lists and marketing communications?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We enforce a strict anti-spam policy. We do not purchase, rent, or trade third-party email lists, nor do we send unsolicited marketing emails. All communications are strictly transactional and permission-based, triggered exclusively by user actions (such as account sign-up, enquiry form submission, or abstract registration).</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" id="faq-q4">
+                        <span>How does your system handle invalid email addresses and spam complaints?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>To protect our domain reputation, we run real-time bounce and complaint monitoring integrated with Amazon SES. Any email address that results in a hard bounce (e.g., invalid address) or a spam complaint is automatically and permanently suppressed. This maintains our deliverability standards and keeps our bounce/complaint rates close to zero.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" id="faq-q5">
+                        <span>Can I unsubscribe from notifications or request account deletion?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. Non-essential academic updates include a clear unsubscribe link. For critical transaction notifications, you can request account deactivation or total record deletion at any time by contacting our support team at <a href="mailto:support@conferencealert.online">support@conferencealert.online</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact & Inquiry Section -->
     <section class="contact-section" id="contact-section">
         <div class="contact-container">
@@ -507,6 +586,9 @@
                         <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
                             <span>Submit Enquiry</span>
                         </button>
+                        <p style="font-size:13px; color:var(--text-muted); text-align:center; margin-top:var(--space-1);">
+                            &#9993; You will receive a transactional confirmation email at your address upon submission.
+                        </p>
                     </form>
                 </div>
             </div>
@@ -529,6 +611,12 @@
                         Connecting the international scientific community through structured virtual environments. 
                         Democratizing research dissemination and academic collaboration across global borders.
                     </p>
+                    <div class="footer-company-details" style="margin-top: var(--space-2); font-size: 13px; color: var(--text-secondary); line-height: 1.6;">
+                        <p style="margin-bottom: 4px;"><strong>ConferenceAlert Academic Association</strong></p>
+                        <p style="margin-bottom: 4px;">Level 4, Academic Plaza, HITEC City, Hyderabad, 500081, India</p>
+                        <p style="margin-bottom: 4px;">Official Support: <a href="mailto:support@conferencealert.online" style="color: var(--primary-color); font-weight: 500;">support@conferencealert.online</a></p>
+                        <p>Helpline: +91 94408 26021</p>
+                    </div>
                 </div>
                 
                 <div class="footer-nav-group">
@@ -537,16 +625,19 @@
                         <li><a href="#">Home</a></li>
                         <li><a href="#about-section">About</a></li>
                         <li><a href="#disciplines-section">Disciplines</a></li>
+                        <li><a href="#faq-section">FAQs</a></li>
+                        <li><a href="/support">Support</a></li>
                         <li><a href="#contact-section">Contact Us</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-nav-group">
-                    <h4>Legal & Policies</h4>
+                    <h4>Legal &amp; Policies</h4>
                     <ul>
-                        <li><a href="#" id="link-privacy">Privacy Policy</a></li>
-                        <li><a href="#" id="link-terms">Terms & Conditions</a></li>
+                        <li><a href="/privacy-policy" id="link-privacy">Privacy Policy</a></li>
+                        <li><a href="/terms" id="link-terms">Terms &amp; Conditions</a></li>
                         <li><a href="#" id="link-refund">Refund Policy</a></li>
+                        <li><a href="/support" id="link-support-footer">Support Center</a></li>
                     </ul>
                 </div>
 
